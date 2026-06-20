@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Dreams - Smart Closet IA</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <div class="bg-animated-dreams">
+        <div class="dream-circle dc-gold"></div>
+        <div class="dream-circle dc-black"></div>
+    </div>
+
+    <header class="header-dreams">
+        <div class="header-container">
+            <div class="brand-wrapper">
+                <i class="ph ph-unite logo-icon"></i>
+                <span class="logo-text">DREAMS</span>
+            </div>
+            
+            <nav class="nav-dreams">
+                <button class="nav-btn active" onclick="switchPage('home')">
+                    <i class="ph ph-house"></i>
+                    <span>Home</span>
+                </button>
+                <button class="nav-btn look-btn" onclick="switchPage('criar-look')">
+                    <i class="ph ph-t-shirt"></i>
+                    <span>Criar Look</span>
+                </button>
+                <button class="nav-btn online-btn" onclick="switchPage('buscar-online')">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <span>Buscar Online</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="app-main-wrapper">
+        
+        <section id="page-home" class="page-section active">
+            <div class="stats-dreams">
+                <div class="stat-card-dreams card-total-pecas">
+                    <div class="stat-content">
+                        <span>Total de Peças</span>
+                        <strong>128</strong>
+                    </div>
+                    <i class="ph ph-coat-hanger"></i>
+                    <div class="decor-bar"></div>
+                </div>
+
+                <div class="stat-card-dreams card-categoria-top">
+                    <div class="stat-content">
+                        <span>Categoria Top</span>
+                        <strong>Tops / Camisetas</strong>
+                    </div>
+                    <i class="ph ph-sparkles"></i>
+                    <div class="decor-bar"></div>
+                </div>
+
+                <div class="stat-card-dreams card-estacao-top">
+                    <div class="stat-content">
+                        <span>Estação Principal</span>
+                        <strong>Verão (High)</strong>
+                    </div>
+                    <div class="icon-wrapper-dreams">
+                        <i class="ph ph-sun"></i>
+                    </div>
+                    <div class="decor-bar"></div>
+                </div>
+            </div>
+
+                  <div class="filters-dreams">
+<div class="backup-section">
+    <h3 class="backup-title">
+        💾 Backup & Sincronização
+    </h3>
+
+    <div class="backup-actions-group">
+        <button class="btn-backup export" onclick="alert('Exportar Closet')" >
+            <i class="ph ph-export"></i>
+            Exportar Closet
+        </button>
+
+        <button class="btn-backup import"  onclick="alert('Importar Closet')" >
+            <i class="ph ph-import"></i>
+            Importar Closet
+        </button>
+    </div>
+</div> 
+
+    <div class="search-and-actions">
+
+        <div>
+            <h2 class="section-title-gradient">Meu Closet Digital</h2>
+            <p>0 peças encontradas</p>
+        </div>
+
+        <div class="search-bar-dreams">
+            <i class="ph ph-magnifying-glass"></i>
+            <input type="text" placeholder="Buscar roupas...">
+        </div>
+
+        <div class="backup-actions-group">
+            <button class="btn-backup import">
+                <i class="ph ph-camera"></i>
+                Tirar Foto
+            </button>
+
+            <button class="btn-backup export">
+                <i class="ph ph-plus"></i> 
+                Adicionar Roupa
+            </button>
+        </div>
+
+    </div>
+
+    <div class="pills-container">
+
+        <button class="pill-btn active-all">
+            <i class="ph ph-sparkle"></i>
+            Todas
+        </button>
+
+        <button class="pill-btn pill-inactive">
+            <i class="ph ph-leaf"></i>
+            Primavera
+        </button>
+
+        <button class="pill-btn pill-inactive">
+            <i class="ph ph-sun"></i>
+            Verão
+        </button>
+
+        <button class="pill-btn pill-inactive">
+            <i class="ph ph-cloud"></i>
+            Outono
+        </button>
+
+        <button class="pill-btn pill-inactive">
+            <i class="ph ph-snowflake"></i>
+            Inverno
+        </button>
+
+    </div>
+
+</div>
+     <div class="bento-grid-dreams">
+                <div class="clothing-card-dreams bento-featured">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600" alt="Roupa">
+                        <span class="badge-dreams badge-category">Tops</span>
+                        <span class="badge-dreams badge-season">Verão</span>
+                        <div class="card-overlay-actions">
+                            <button class="action-btn btn-analisar"><i class="ph ph-eye"></i></button>
+                            <button class="action-btn btn-editar"><i class="ph ph-pencil"></i></button>
+                            <button class="action-btn btn-excluir"><i class="ph ph-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="clothing-card-dreams bento-medium">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400" alt="Roupa">
+                        <span class="badge-dreams badge-category">Bottoms</span>
+                        <span class="badge-dreams badge-season">Inverno</span>
+                        <div class="card-overlay-actions">
+                            <button class="action-btn btn-analisar"><i class="ph ph-eye"></i></button>
+                            <button class="action-btn btn-excluir"><i class="ph ph-trash"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="page-criar-look" class="page-section">
+            <div class="create-look-layout">
+                <div class="closet-sidebar-panel">
+                    <h3>Minhas Peças</h3>
+                    <div class="draggable-items-grid">
+                        <div class="draggable-item-card">
+                            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=150" alt="Item">
+                        </div>
+                        <div class="draggable-item-card">
+                            <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=150" alt="Item">
+                        </div>
+                    </div>
+
+                    <div class="ia-assistant-card">
+                        <div class="ia-header">
+                            <i class="ph ph-sparkles"></i>
+                            <h4>Assistente de Look IA</h4>
+                        </div>
+                        <p>Escolha uma ocasião para gerar sugestões:</p>
+                        <div class="ia-occasions-grid">
+                            <button class="btn-occasion">🎉 Festa</button>
+                            <button class="btn-occasion">💼 Trabalho</button>
+                            <button class="btn-occasion">👕 Casual</button>
+                            <button class="btn-occasion">🎩 Formal</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="look-builder-panel">
+                    <div class="drop-zone-dreams">
+                        <i class="ph ph-plus-circle drop-icon"></i>
+                        <p>Arraste e solte as peças aqui para montar o seu visual</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="page-buscar-online" class="page-section">
+            <div class="search-online-card">
+                <h2 class="section-title-gradient">Buscar Roupas Online</h2>
+                <div class="search-type-toggles">
+                    <button class="btn-search-type active"><i class="ph ph-shopping-bag"></i> Lojas (Shein, Zara...)</button>
+                    <button class="btn-search-type"><i class="ph ph-google-logo"></i> Google Imagens</button>
+                    <button class="btn-search-type"><i class="ph ph-globe"></i> Busca Geral</button>
+                </div>
+                <div class="search-bar-dreams extended">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Digite o que deseja buscar nas 8 lojas integradas...">
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <button class="btn-help-floating">
+        <i class="ph ph-question"></i>
+        <span>Como usar</span>
+    </button>
+
+    <script>
+        function switchPage(pageId) {
+            // Remove classe ativa de todas as seções e botões
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+            
+            // Ativa a seção correspondente
+            document.getElementById('page-' + pageId).classList.add('active');
+            
+            // Ativa o botão correspondente baseado em classes específicas
+            if(pageId === 'home') document.querySelector('.nav-btn:not(.look-btn):not(.online-btn)').classList.add('active');
+            if(pageId === 'criar-look') document.querySelector('.look-btn').classList.add('active');
+            if(pageId === 'buscar-online') document.querySelector('.online-btn').classList.add('active');
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
